@@ -99,11 +99,11 @@ body {
 }
 
 .card-yellow {
-  background-image: url("Gui/cell1.png");
+  background-image: url("/pack/Gui/cell1.png");
 }
 
 .card-blue {
-  background-image: url("Gui/cell2.png");
+  background-image: url("/pack/Gui/cell2.png");
 }
 
 .card:focus-within {
