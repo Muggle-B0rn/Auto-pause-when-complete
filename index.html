@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="theme-color" content="#081e29" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>اتوبيس كومبليت</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="screen">
+    <header class="hero">
+      <img src="Gui/city.png" alt="" class="city" />
+      <img src="Gui/time.png" alt="الوقت" class="time" />
+      <img src="Gui/bus.png" alt="أتوبيس" class="bus" />
+      <img src="Gui/road.png" alt="" class="road" />
+    </header>
+
+    <!-- كروت الفئات -->
+    <form class="cards-container" onsubmit="return false;">
+      <div class="card card-yellow">
+        <label for="boy">👤 ولد</label>
+        <input id="boy" type="text" autocomplete="off" />
+      </div>
+
+      <div class="card card-blue">
+        <label for="girl">👧 بنت</label>
+        <input id="girl" type="text" autocomplete="off" />
+      </div>
+
+      <div class="card card-yellow">
+        <label for="animal">🦁 الحيوان</label>
+        <input id="animal" type="text" autocomplete="off" />
+      </div>
+
+      <div class="card card-blue">
+        <label for="plant">🌱 النبات</label>
+        <input id="plant" type="text" autocomplete="off" />
+      </div>
+
+      <div class="card card-yellow">
+        <label for="food">🍕 الأكل</label>
+        <input id="food" type="text" autocomplete="off" />
+      </div>
+
+      <div class="card card-blue">
+        <label for="country">🌍 البلاد</label>
+        <input id="country" type="text" autocomplete="off" />
+      </div>
+
+      <button type="submit" class="stop-btn">على جنب يا اسطى</button>
+    </form>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
